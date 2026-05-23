@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml xmlns:frss="https://freshrss.org/opml" version="2.0">
+  <head>
+    <title>FreshRSS</title>
+    <dateCreated>Sat, 23 May 2026 16:29:41 +0800</dateCreated>
+  </head>
+  <body>
+    <outline text="AI 开发者日报" type="rss" xmlUrl="https://ainews.liduos.com/rss.xml" htmlUrl="https://ainews.liduos.com/" description="专为中文开发者打造的 AI 技术日报，每日更新，提供文章和播客双重形式，用通俗语言解读前沿技术。&#10; 汇总 AI 开发领域的 X、Reddit 和 Discord 社区讨论，精选开发者值得关注的信息，支持 RSS 和邮件订阅。" frss:cssFullContent=".w-full"/>
+  </body>
+</opml>

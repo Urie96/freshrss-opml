@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml xmlns:frss="https://freshrss.org/opml" version="2.0">
+  <head>
+    <title>FreshRSS</title>
+    <dateCreated>Sat, 23 May 2026 18:33:26 +0800</dateCreated>
+  </head>
+  <body>
+    <outline text="AIGC Weekly" type="rss" xmlUrl="https://quaily.com/op7418/feed/atom" description="feedId:41795937307751551+userId:42030064782947328&#10;&#10;如果你是AI从业人员或者想加入AI领域工作，这个周刊非常适合你。&#10;&#10;从ChatGPT发布的那周开始更新稳定运营两年，口碑和品质保证，很多看周刊长大的朋友都已经在行业站稳脚跟。&#10;&#10;免费订阅也可以获得日常内容更新，如果是付费会员可以获得：&#10;&#10;订阅后可以获得，一份不只有新闻资讯的AIGC周刊：&#10;1️⃣记录上周值得关注的AI领域主要发布；&#10;2️⃣核心从业者需要关注的AI动态（融资、产品迭代、优质视觉创作）；&#10;3️⃣涉及各个AI领域的优质内容（LLM、图像视频、声音、具身智能）；&#10;4️⃣过去一周最重要的研究论文和简短解读介绍。&#10;&#10;最重要的的：还可以加入核心粉丝群获得最及时的AI资讯通知和优先工作撮合机会。&#10;单次买断一年更新，周刊本身每年200元订阅费用。&#10;&#10;作者歸藏：AI产品、AI艺术家、AI图像及视频专家、多家AI产品顾问、丰富的AI产品实践经验。" frss:cssFullContent=".post-content-inner"/>
+  </body>
+</opml>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml xmlns:frss="https://freshrss.org/opml" version="2.0">
+  <head>
+    <title>FreshRSS</title>
+    <dateCreated>Sat, 23 May 2026 18:03:48 +0800</dateCreated>
+  </head>
+  <body>
+    <outline text="掘金" type="rss" xmlUrl="https://juejin.cn/rss" htmlUrl="https://juejin.cn/" description="一个帮助开发者成长的社区，挖掘最优质的互联网技术" frss:cssFullContent=".article"/>
+  </body>
+</opml>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml xmlns:frss="https://freshrss.org/opml" version="2.0">
+  <head>
+    <title>FreshRSS</title>
+    <dateCreated>Sat, 23 May 2026 18:24:51 +0800</dateCreated>
+  </head>
+  <body>
+    <outline text="Daily trending repositories on GitHub" type="HTML+XPath" xmlUrl="https://github.com/trending?since=daily" htmlUrl="https://github.com/trending?since=daily" description="Daily trending repositories on GitHub" frss:xPathItem="//article[contains(concat(' ', normalize-space(@class), ' '), ' Box-row ')]" frss:xPathItemTitle="descendant::h2/a" frss:xPathItemContent="descendant::p[contains(concat(' ', normalize-space(@class), ' '), ' color-fg-muted ')]" frss:xPathItemUri="descendant::h2/a/@href" frss:xPathItemAuthor="substring-before(normalize-space(descendant::h2/a/span[contains(concat(' ', normalize-space(@class), ' '), ' text-normal ')]), ' /')" frss:xPathItemThumbnail="descendant::img[contains(concat(' ', normalize-space(@class), ' '), ' avatar ')][1]/@src" frss:xPathItemCategories="descendant::span[@itemprop='programmingLanguage']" frss:xPathItemUid="descendant::h2/a/@href" frss:cssFullContent=".markdown-body"/>
+  </body>
+</opml>
